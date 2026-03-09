@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admisson</title>
+        <style>
+            .div_form{
+                display: inline-block;
+                margin-left: 60px;
+            }
+            .menu_image{
+                display:inline-block;
+                width: 40px;
+            }
+            .div_menu{
+                display: inline-block;
+            }
+            .marks{
+                width: 60px;
+                margin-right: 63px;
+            }
+            select{
+                margin-bottom: 18px;
+            }
+            label {
+                margin-left: 30px ;
+            }
+            .div_main_heading{
+                font-family: 'Segoe UI';
+                color: white;
+                background-color: rgba(48, 82, 110, 0.829);
+            }
+            .sub_heading{
+                font-family: 'Segoe UI';
+                color: white;
+                background-color: rgb(21, 105, 85);
+            }
+            input{
+                margin-right: 10px;
+                margin-bottom:15px;
+                margin-left: 10px;
+                width: 190px;
+            }
+            button{
+                height: 20px; 
+                font-size:14px;
+                width: 80px;}
+                .address,.div1{
+                    display: inline-block;
+                    vertical-align: top;
+                    font-family: 'Segoe UI';
+                }
+                .div2{
+                    width: 690px;
+                }
+        </style>
+    </head>
+    <body>
+            <div class="div_form">
+                   <div><h1 class="div_main_heading">Admisson Form</h1></div>
+                   <div class="sub_heading"><h3>PERSONAL INFORMATION</h3></div>
+                   <form>
+                    <div>
+                   <div class="div1">
+                     <div><label>FIRST NAME:</label><input type="text" placeholder="FIRST NAME"></div>
+                     <div><label>FATHER'S NAME:</label><input type="text" placeholder="FATHER'S NAME"></div>
+                     <div><label>CONTACT:</label><input type="number" placeholder="CONTACT NUMBER"></div>
+                     <div><label>NATIONALITY:</label><input type="text"></div>
+                    </div>
+                    <div class="div1">
+                    <div><label>MIDDLE NAME:</label><input type="text" placeholder="MIDDLE NAME"></div>
+                    <div><label>MOTHER'S NAME:</label><input type="text" placeholder="MOTHER'S NAME"></div>
+                    <div><label>E-MAIL ADDRESS:</label><input type="email" placeholder="E-MAIL ADDRESS"></div>
+                    <div><label>RELIGION:</label><input type="text"></div>
+                    </div>
+                <div class="div1">
+                    <div><label>LAST NAME:</label><input type="text" placeholder="LAST NAME"></div>
+                    <div><label>GUARDIAN'S NAME:</label><input type="text" placeholder="GUARDIAN'S NAME"></div>
+                    <div><label>DOB:</label><input type="date" placeholder="DOB"></div>
+                </div>
+                <div class="div1">
+                    <div><label for="CASTES">CASTE:</label>
+                    <select name="CASTES" id="CASTES">
+                        <option value="CASTE">CASTE</option>
+                        <option value="GENERAL">GENERAL</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="OBC-A">OBC-A</option>
+                        <option value="OBC-B">OBC-B</option>
+                    </select>
+                            <label for="GENDERS">GENDER:</label>
+                            <select name="GENDERS" id="GENDERS">
+                                <option value="GENDER">GENDER</option>
+                                <option value="MALE">MALE</option>
+                                <option value="FEMALE">FEMALE</option>
+                                <option value="OTHERS">OTHERS</option>
+                            </select>
+                        </div>
+                </div>
+                <div class="address"><label>ADDRESS:</label><input type="text" placeholder="ADDRESS" class="div2"></div>
+                <div>
+                        <div class="sub_heading"><h3>ACADEMIC INFORMATION</h3></div>
+                        <div class="div1"><label>NAME OF INSTITUTION OF LAST QUALIFYING EXAMNATION:</label><input type="text" class="div2"></div>
+                        <div class="div1"><label>NAME OF LAST QUALIFYING EXAMNATION:</label><input type="text" class="div2"></div>
+                        <div class="div1"><label>MARKS OBTAINED IN LAST QUALIFYING EXAMNATION:</label><input type="number"></div>
+                        <div class="div1"><label>PERCENTAGE:</label><input type="number"></div>
+                        <div class="div1"><label>FULL MARKS:</label><input type="number"></div>
+                </div>
+                        <div class="sub_heading"><h4>BEST OF FOUR SUBJECTS</h4></div>
+                        <div>
+                            <div>
+                                <div class="div1"><label>SUBJECT1:</label><input type="text"></div>
+                                <div class="div1"><label>SUBJECT2:</label><input type="text"></div>
+                                <div class="div1"><label>SUBJECT3:</label><input type="text"></div>
+                                <div class="div1"><label>SUBJECT4:</label><input type="text"></div>
+                            </div>
+                            <div>
+                                <div class="div1"><label>MARKS IN SUBJECT1:</label><input type="number" class="marks"></div>
+                                <div class="div1"><label>MARKS IN SUBJECT2:</label><input type="number" class="marks"></div>
+                                <div class="div1"><label>MARKS IN SUBJECT3:</label><input type="number" class="marks"></div>
+                                <div class="div1"><label>MARKS IN SUBJECT4:</label><input type="number" class="marks"></div>
+                            </div>
+                        </div>
+                   </form>
+       <center><button>Submit</button></center>
+                </div>
+    </body>
+</html>

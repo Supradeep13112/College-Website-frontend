@@ -1,0 +1,35 @@
+.content {
+    font-size: medium;
+    font-family: 'Segoe UI';
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.heading{
+    background-color: rgba(48, 82, 110, 0.829);
+    color: white !important;
+}
+.image{
+    border-radius: 20px; ;
+    width: 400px;
+    float: right;
+}
+p{
+    width: 30px;
+    margin-bottom: 70px;
+}
+table{
+    border-collapse: collapse;
+    float:right;
+    text-align: center;
+    border: 1px solid black;
+    width: 50%;
+    height: 40%;
+}
+td{
+    padding: 10px;
+    border: 1px solid black;
+}
+th{
+    padding: 10px;
+    border: 1px solid black;
+}
